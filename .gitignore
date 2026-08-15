@@ -1,0 +1,25 @@
+# Local / secrets
+service_config.json
+*.cache
+*.log
+log.txt
+configs.txt
+output.cache
+requests.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
